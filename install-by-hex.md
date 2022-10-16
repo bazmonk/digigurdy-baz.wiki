@@ -61,3 +61,7 @@ If after clicking the button you see this and nothing else happens:
 You're good-to-go.  The loading screen shows the version and you can use that to verify you're running off the new code.
 
 You can unplug the digigurdy now and put the access cover back on.  They'll always be available here, but it's a good idea to hold on to the HEX file in case you need/want to load up an older version.
+
+## Questions?  Problems?
+
+You can [file an issue](https://github.com/bazmonk/digigurdy-baz/issues) here that I will try to respond to as quickly as possible.  Alternately, the DigiGurdy Facebook group is a great resource and lots of people are willing to help.
