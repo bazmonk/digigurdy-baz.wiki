@@ -26,7 +26,7 @@ On the underside of your gurdy are three access panels.  Unscrew and open up the
 
 Where ever you installed the Teensyduino software (on a Mac this will be under `Applications`, on Windows this is probably in `Program Files`), find the loader program in the `hardware/tools` folder.  The program itself is just named "Teensy", and when you run it, it looks like this:
 
-![Teensy Loader Main Screen](teensy-loader.png)
+![Teensy Loader Main Screen](https://raw.githubusercontent.com/wiki/bazmonk/digigurdy-baz/teensy-loader.png)
 
 ## Open the HEX file
 
