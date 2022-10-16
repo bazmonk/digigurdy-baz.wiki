@@ -16,7 +16,7 @@ In the `/builds` folder of the repository are `.hex` files.  Download the latest
 
 ## Get access to your Teensy unit
 
-(This part is referring to the new style digigurdies as of Oct 2022)
+(This part is referring to the new style digigurdies as of Oct 2022, but the image is from an older one.  Your Teensy won't be this visible inside the gurdy.)
 
 On the underside of your gurdy are three access panels.  Unscrew and open up the middle one.  Just behind some wire plugs is the Teensy unit itself.  If you're having trouble finding it, turn your gurdy on: the Teensy unit has a little orange LED light on it that should be easy to spot.
 
