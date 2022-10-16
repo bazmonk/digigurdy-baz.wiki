@@ -10,7 +10,7 @@ Head over to https://www.pjrc.com/teensy/td_download.html and download the offic
 
 ## Download the new software
 
-In the `/builds` folder are `.hex` files.  Download the latest one (or the version you wish).
+In the `/builds` folder of the repository are `.hex` files.  Download the latest one (or the version you wish).
 
 * The files are names with their version, and what type of Teensy unit they are built for.  New digigurdies are using the Teensy4.1, but 3.6 models were built in the past.
 
