@@ -22,6 +22,8 @@ On the underside of your gurdy are three access panels.  Unscrew and open up the
 
 **You don't need to unplug anything or remove the Teensy unit!**  Next to the orange LED light is a little white button.  You just need to be able to press that button in a couple steps...
 
+![Teensy Loader Automatic Mode](https://raw.githubusercontent.com/wiki/bazmonk/digigurdy-baz/teensy_unit.png) 
+
 ## Open the Teensy Loader program
 
 Where ever you installed the Teensyduino software (on a Mac this will be under `Applications`, on Windows this is probably in `Program Files`), find the loader program in the `hardware/tools` folder.  The program itself is just named "Teensy", and when you run it, it looks like this:
@@ -32,11 +34,11 @@ Where ever you installed the Teensyduino software (on a Mac this will be under `
 
 In the Teensy Loader, hit the top left icon (or go to "File->Open HEX File") and select the file you downloaded.
 
-
-
 ## Turn on "Automatic Mode" in the Teensy Loader
 
-Click the top-right icon (or select "Operation->Automatic Mode") in the loader program.
+Click the top-right icon (or select "Operation->Automatic Mode") in the loader program.  _It may already be on._
+
+![Teensy Loader Automatic Icon](https://raw.githubusercontent.com/wiki/bazmonk/digigurdy-baz/teensy-loader-auto-icon.png) ![Teensy Loader Automatic Mode](https://raw.githubusercontent.com/wiki/bazmonk/digigurdy-baz/teensy-loader-automatic.png)
 
 ## Plug in your digigurdy to your computer via USB
 
@@ -50,9 +52,9 @@ Once you press it, the loader will automatically go through the steps of loading
 
 If after clicking the button you see this and nothing else happens:
 
-PICTURE
+![Teensy Loader Automatic Mode](https://raw.githubusercontent.com/wiki/bazmonk/digigurdy-baz/teensy-loader-program.png) 
 
-...you weren't in Automatic Mode.  That's ok: just click the "AUTO" icon now.
+...you weren't in Automatic Mode (see how it's not enabled).  That's ok: just click the "AUTO" icon now and it'll do the same thing.
 
 ## Done!
 
