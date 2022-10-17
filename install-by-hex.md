@@ -58,12 +58,6 @@ Open up the Teensy program you found in the last step.  It looks like this:
 
 In the Teensy Loader, hit the top left icon (or go to "File->Open HEX File") and select the file you downloaded.
 
-## Turn on "Automatic Mode" in the Teensy Loader
-
-Click the top-right icon (or select "Operation->Automatic Mode") in the loader program.  _It may already be on._
-
-![Teensy Loader Automatic Icon](https://raw.githubusercontent.com/wiki/bazmonk/digigurdy-baz/teensy-loader-auto-icon.png) ![Teensy Loader Automatic Mode](https://raw.githubusercontent.com/wiki/bazmonk/digigurdy-baz/teensy-loader-automatic.png)
-
 ## Plug in your digigurdy to your computer via USB
 
 The included cable might make this awkward because it's short, but do what you gotta do :-). This won't take long...
