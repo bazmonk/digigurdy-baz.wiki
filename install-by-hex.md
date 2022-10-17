@@ -72,7 +72,7 @@ This program will only work _while_ the Teensy Loader is running.  Usually, the 
 
 You're good-to-go!  The loading screen shows the version and you can use that to verify you're running off the new code.
 
-You can unplug the digigurdy now and put the access cover back on.  They'll always be available here, but it's a good idea to hold on to the HEX file in case you need/want to load up an older version.
+You can unplug the digigurdy now.  They'll always be available here, but it's a good idea to hold on to the HEX file in case you need/want to load up an older version.
 
 ## Questions?  Problems?
 
