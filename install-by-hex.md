@@ -38,7 +38,7 @@ When I announce new versions, I will specify which branch they are in.  Towards 
 
 In the `/builds` folder of the repository are `.hex` files.
 
-* The files are named with their version, and what type of Teensy unit they are built for.  New digigurdies are using the Teensy4.1, but 3.6 models were built in the past.
+* The files are named with their version, and what type of Teensy unit they are built for.  New digigurdies are using the Teensy4.1, but 3.5 models were built in the past.
 
 ## Find the Teensy Loader
 
