@@ -6,23 +6,47 @@ Beginning with version 1.7.99 and up, pre-built versions of the digigurdy softwa
 
 Head over to https://www.pjrc.com/teensy/td_download.html and download the official Teensy software, and install it on your computer.
 
-(The "Teensy" unit is the name of the actual little computer that powers the digigurdy)
+### Windows
+
+For Windows you'll have to download the Arduino software separately, and then install the Teensyduino on top.  Here's a link straight to the latest version of the Arduino software that works:
+
+https://downloads.arduino.cc/arduino-1.8.19-windows.exe
+
+The default options are fine.  There is a step that will ask you which libraries you want to install: you don't need to install any of them, but if you leave it as default and install them, it's fine.  After you've installed that, install the Teensyduino software:
+
+https://www.pjrc.com/teensy/td_157/TeensyduinoInstall.exe
+
+Again, the default options should work fine.
+
+### Mac
+
+For Macs, the Teensyduino software has the Arduino portion built-in.  For MacOS Sierra and up, you can just install this:
+
+https://www.pjrc.com/teensy/td_157/Teensyduino_MacOS_Catalina.zip
+
+Older versions are available on the main link above.
 
 ## Download the new software
 
-In the `/builds` folder of the repository are `.hex` files.  Download the latest one (or the version you wish).
+Grab the latest copy of the repository.  The repository is organized into branches and you'll want to grab the right one.  For example, this is the "testing" branch:
 
-* The files are names with their version, and what type of Teensy unit they are built for.  New digigurdies are using the Teensy4.1, but 3.6 models were built in the past.
+https://github.com/bazmonk/digigurdy-baz/tree/testing
 
-## Get access to your Teensy unit
+When I announce new versions, I will specify which branch they are in.  Towards the top-right of the page is a green "Code" button.  Click that, and there's an option to download the repository as a ZIP file.  You **can** download just the HEX file (that's the pre-compiled code you'll need), but web browsers often try to do strange things when you save unfamiliar files.  Downloading the ZIP file and unzipping it on your computer prevents that.
 
-(This part is referring to the new style digigurdies as of Oct 2022, but the image is from an older one.  Your Teensy won't be this visible inside the gurdy.)
+![Repo Zip Download Screen](https://raw.githubusercontent.com/wiki/bazmonk/digigurdy-baz/download-zip.png) 
 
-On the underside of your gurdy are three access panels.  Unscrew and open up the middle one.  Just behind some wire plugs is the Teensy unit itself.  If you're having trouble finding it, turn your gurdy on: the Teensy unit has a little orange LED light on it that should be easy to spot.
+In the `/builds` folder of the repository are `.hex` files.
 
-**You don't need to unplug anything or remove the Teensy unit!**  Next to the orange LED light is a little white button.  You just need to be able to press that button in a couple steps...
+* The files are named with their version, and what type of Teensy unit they are built for.  New digigurdies are using the Teensy4.1, but 3.6 models were built in the past.
 
-![Teensy Loader Automatic Mode](https://raw.githubusercontent.com/wiki/bazmonk/digigurdy-baz/teensy_unit.png) 
+## Find the Teensy Loader
+
+Included with the Teensyduino is the loader program, which is simply called "Teensy".  This is what we need... but it's hiding.
+
+On Windows, in your `Program Files (x86)` folder, it will be under `arduino\hardware\tools`.  Find this in your file manager.  You're going to need the "Teensy" program, and the "teensy_reboot" program.
+
+On Mac, open a Finder window, go to `Applications/`, _right-click_ on Teensyduino and select "Show Package Contents", and the programs are under `Contents/Java/hardware/tools`.
 
 ## Open the Teensy Loader program
 
