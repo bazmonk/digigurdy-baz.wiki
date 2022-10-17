@@ -66,6 +66,8 @@ The included cable might make this awkward because it's short, but do what you g
 
 In the same folder where you found the Loader, double-click and run the `teensy_reboot` program.  This will cause the Teensy to load the HEX file you've opened, reboot itself, and start up the new code.
 
+This program will only work _while_ the Teensy Loader is running.  Usually, the way to load up new code is to press a little white button physically on the Teensy unit inside your gurdy.  The `teensy_reboot` program does what that button does, so you don't have to open up the digigurdy to update it.
+
 ## Done!
 
 You're good-to-go!  The loading screen shows the version and you can use that to verify you're running off the new code.
