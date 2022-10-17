@@ -32,7 +32,7 @@ Grab the latest copy of the repository.  The repository is organized into branch
 
 https://github.com/bazmonk/digigurdy-baz/tree/testing
 
-When I announce new versions, I will specify which branch they are in.  Towards the top-right of the page is a green "Code" button.  Click that, and there's an option to download the repository as a ZIP file.  You **can** download just the HEX file (that's the pre-compiled code you'll need), but web browsers often try to do strange things when you save unfamiliar files.  Downloading the ZIP file and unzipping it on your computer prevents that.
+When I announce new versions, I will specify which branch they are in.  Towards the top-right of the page is a green "Code" button.  Click that, and there's an option to download the repository as a ZIP file.  You **can** download just the HEX file (that's the pre-compiled code you'll need), but web browsers often try to do strange things when you save unfamiliar files.  Downloading the ZIP file and unzipping it on your computer prevents that:
 
 ![Repo Zip Download Screen](https://raw.githubusercontent.com/wiki/bazmonk/digigurdy-baz/download-zip.png) 
 
@@ -50,7 +50,7 @@ On Mac, open a Finder window, go to `Applications/`, _right-click_ on Teensyduin
 
 ## Open the Teensy Loader program
 
-Where ever you installed the Teensyduino software (on a Mac this will be under `Applications`, on Windows this is probably in `Program Files`), find the loader program in the `hardware/tools` folder.  The program itself is just named "Teensy", and when you run it, it looks like this:
+Open up the Teensy program you found in the last step.  It looks like this:
 
 ![Teensy Loader Main Screen](https://raw.githubusercontent.com/wiki/bazmonk/digigurdy-baz/teensy-loader.png)
 
@@ -68,21 +68,13 @@ Click the top-right icon (or select "Operation->Automatic Mode") in the loader p
 
 The included cable might make this awkward because it's short, but do what you gotta do :-). This won't take long...
 
-You'll see the orange LED light on your Teensy unit turn on.
+## Run the `teensy_reboot` program
 
-## Press the white button on the Teensy unit
-
-Once you press it, the loader will automatically go through the steps of loading the new code and rebooting the Teensy.
-
-If after clicking the button you see this and nothing else happens:
-
-![Teensy Loader Automatic Mode](https://raw.githubusercontent.com/wiki/bazmonk/digigurdy-baz/teensy-loader-program.png) 
-
-...you weren't in Automatic Mode (see how it's not enabled).  That's ok: just click the "AUTO" icon now and it'll do the same thing.
+In the same folder where you found the Loader, double-click and run the `teensy_reboot` program.  This will cause the Teensy to load the HEX file you've opened, reboot itself, and start up the new code.
 
 ## Done!
 
-You're good-to-go.  The loading screen shows the version and you can use that to verify you're running off the new code.
+You're good-to-go!  The loading screen shows the version and you can use that to verify you're running off the new code.
 
 You can unplug the digigurdy now and put the access cover back on.  They'll always be available here, but it's a good idea to hold on to the HEX file in case you need/want to load up an older version.
 
