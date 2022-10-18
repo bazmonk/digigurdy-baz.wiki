@@ -62,7 +62,7 @@ _Make sure you are selecting the correct file that matches the Teensy unit you h
 
 ## Plug in your digigurdy to your computer via USB
 
-The included cable might make this awkward because it's short, but do what you gotta do :-). This won't take long...
+The very first time you attach your digigurdy to your computer it may take a moment to load up drivers for the first time.
 
 ## Run the `teensy_reboot` program
 
