@@ -21,6 +21,8 @@ Here's a YouTube video walking through the steps for installing pre-compiled cod
 
 [![Loading Software Updates to Digi-Gurdy](https://img.youtube.com/vi/XpZLFBAtYpw/0.jpg)](https://www.youtube.com/watch?v=XpZLFBAtYpw "Loading Software Updates to Digi-Gurdy")
 
+(Don't be frightened by the picture!  You don't have to open it up 😄)
+
 The video references step-by-step instructions, which can be found here:
 
 * [Updating your Digigurdy (with pre-compiled code)](install-by-hex)
