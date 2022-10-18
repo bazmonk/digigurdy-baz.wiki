@@ -36,7 +36,7 @@ When I announce new versions, I will specify which branch they are in.  Towards 
 
 ![Repo Zip Download Screen](https://raw.githubusercontent.com/wiki/bazmonk/digigurdy-baz/download-zip.png) 
 
-In the `/builds` folder of the repository are `.hex` files.
+In the `/builds` folder of the repository are `.hex` files.  Un-zip this file somewhere, find the builds folder, and keep that handy.
 
 * The files are named with their version, and what type of Teensy unit they are built for.  New digigurdies are using the Teensy4.1, but 3.5 models were built in the past.
 
@@ -56,7 +56,9 @@ Open up the Teensy program you found in the last step.  It looks like this:
 
 ## Open the HEX file
 
-In the Teensy Loader, hit the top left icon (or go to "File->Open HEX File") and select the file you downloaded.
+In the Teensy Loader, hit the top left icon (or go to "File->Open HEX File") and select the `.hex` file in the unzipped file you downloaded.
+
+_Make sure you are selecting the correct file that matches the Teensy unit you have._
 
 ## Plug in your digigurdy to your computer via USB
 
