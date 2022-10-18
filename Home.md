@@ -23,7 +23,7 @@ Here's a YouTube video walking through the steps for installing pre-compiled cod
 
 (Performed and narrated by John Dingley himself!)
 
-The video references step-by-step instructions, which can be found here:
+The video references step-by-step instructions, which can be found here (with some slight updates and clarifications):
 
 * [Updating your Digigurdy (with pre-compiled code)](install-by-hex)
 
