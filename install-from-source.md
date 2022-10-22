@@ -50,7 +50,8 @@ With that in place, you should be able to open the `digigurdy-baz.ino` file in T
 
 ![teensyduino settings](https://raw.githubusercontent.com/wiki/bazmonk/digigurdy-baz/teensyduino.png)
 
-NOTE: Make sure in particular that the Teensy version is correct and that "USB Type" is "Serial + MIDI".  
+* NOTE: Make sure in particular that the Teensy version is correct and that "USB Type" is "Serial + MIDI".  
+* NOTE: Make sure you select "Fastest" for Teensy4.1.  This matters!
 
 After uploading, it should automatically restart and be ready-to-go!
 
