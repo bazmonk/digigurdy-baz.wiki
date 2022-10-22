@@ -36,7 +36,7 @@ Working with git is beyond the scope of these instructions, but you can find not
 
 * [Building Digigurdy-baz manually](install-from-source)
 
-## Controls
+## Setup, Operation, Play
 
 ### Connecting to a Synthesizer
 
@@ -52,9 +52,9 @@ In addition to a synthesizer, it needs samples of hurdy gurdy sounds to work wit
 
 https://github.com/bazmonk/digigurdy-baz/blob/main/soundfonts/vienna-alto-mod11.sf2
 
-## Operation, Setup, and Play
+### Controls
 
-Here's a quick video explaining the controls:
+Here's a quick video explaining the controls (**THIS IS OLD, need to re-do the video**):
 
 https://www.youtube.com/watch?v=yC0skMH7qog
 
@@ -82,7 +82,7 @@ From there, you will be shown the Startup Menu.  There's options here to load on
 
 **New Users**: the four preset options are for you!  Each one is a reasonable combination, and they're good starting points while you experiment with making others.
 
-#### Other Options
+### Other Options
 The "Other Options" menu at startup offers two options:
 * Clear EEPROM - this clears the memory and save slots (and all of your digigurdy's memory).  First-time installations should do this just to be sure (other data in there can cause bugs, and sometimes the save format changes a little).  It doesn't hurt to do this after upgrading, either...
 * Playing Screen - during actual play, you can either have a large "C7"-like display, or that side-by-side with a staff graphic showing the note as well.  This is adjustable here.
