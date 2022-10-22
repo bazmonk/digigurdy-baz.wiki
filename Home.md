@@ -76,9 +76,11 @@ Starting with v1.9.1, the three "ex[123]" keys do this:
 
 ### Startup
 
-After showing the Adafruit logo (represent!) and a title screen, crank detection will silently work in the background for about 5 seconds.
+After showing the Adafruit logo (represent!) and a title screen, ~~crank detection will silently work in the background for about 5 seconds.~~
 
-* **DO NOT TURN THE CRANK DURING CRANK DETECTION!**  It can fool the crank detection into paradoxically not detecting a crank.  Since > v1.0 crank detection is much faster, so this is a lot harder to do now.  If you manage to do it--you're fast!--just restart it again.
+* ~~**DO NOT TURN THE CRANK DURING CRANK DETECTION!**  It can fool the crank detection into paradoxically not detecting a crank.  Since > v1.0 crank detection is much faster, so this is a lot harder to do now.  If you manage to do it--you're fast!--just restart it again.~~
+
+_Optical crank-driven models do not require crank detection._
 
 From there, you will be shown the Startup Menu.  There's options here to load one of the included presets, load a tuning you've saved before, set up a new tuning, and other options.
 
