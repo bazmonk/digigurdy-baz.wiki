@@ -65,7 +65,7 @@ The keys for navigating the menus work much like the original code did.  The bot
 During play, these are all the "hidden" keycombos:
 * "X" + "A" = Pause menu: save/load/change tuning, turn drones on/off
 * "X" + "B" = Toggle through capos (just like the button on newer ones)
-* "1" + Tpose Down or Tpose Up = Transpose up and down (just like the buttons on newer ones)
+* "1" + T-UP or T-DOWN = Transpose up and down (just like the buttons on newer ones)
 
 Starting with v1.9.1, the three "ex[123]" keys do this:
 * "ex1" - Toggles pause menu, also toggles out of the main pause menu screen
