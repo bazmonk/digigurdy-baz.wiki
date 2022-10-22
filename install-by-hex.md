@@ -79,3 +79,5 @@ You can unplug the digigurdy now.  They'll always be available here, but it's a 
 ## Questions?  Problems?
 
 You can [file an issue](https://github.com/bazmonk/digigurdy-baz/issues) here that I will try to respond to as quickly as possible.  Alternately, the DigiGurdy Facebook group is a great resource and lots of people are willing to help.
+
+And don't worry... it's very hard (i.e. I don't know if it's really possible) to *break* the Teensy unit by doing this.  Whatever problem you run into, it's probably fixable :-)
