@@ -13,7 +13,7 @@ These are the latest builds available pre-compiled.  The builds are `.hex` files
 | Crank Style | Teensy Board | Screen Type | Version | Branch | ZIP Download |
 | --- | ----------- | --------- | --- | --- | --- |
 | | | | | | |
-| Optical | Teensy4.1 | "White" OLED | 1.9.6 | [testing](https://github.com/bazmonk/digigurdy-baz/tree/testing) | https://github.com/bazmonk/digigurdy-baz/archive/refs/heads/testing.zip |
+| Optical | Teensy4.1 | "White" OLED | 1.9.7 | [testing](https://github.com/bazmonk/digigurdy-baz/tree/testing) | https://github.com/bazmonk/digigurdy-baz/archive/refs/heads/testing.zip |
 | | | | | | |
 | Motor | Teensy3.5 | "White" and "Blue" OLED | 1.4.1 | [v1.4.1](https://github.com/bazmonk/digigurdy-baz/tree/v1.4.1) | https://github.com/bazmonk/digigurdy-baz/archive/refs/heads/v1.4.1.zip |
 | Motor | Teensy4.1 | "White" OLED | 1.4.1 | [v1.4.1](https://github.com/bazmonk/digigurdy-baz/tree/v1.4.1) | https://github.com/bazmonk/digigurdy-baz/archive/refs/heads/v1.4.1.zip |
