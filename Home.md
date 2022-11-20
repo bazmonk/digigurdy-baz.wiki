@@ -10,13 +10,13 @@ Refer here for help compiling, installing, and using this code on your Digigurdy
 
 These are the latest builds available pre-compiled.  The builds are `.hex` files in the `/builds` folder in these branches of the repository.  Developers and tinkerers should probably clone the repository via git to make it easy to keep it up-to-date.  Users can simply download the ZIP file here as-needed, extract it on your computer, and find the builds folder in it.
 
-| Crank Style | Teensy Board | Screen Type | Secondary Audio | Version | Branch | ZIP Download |
-| --- | ----------- | --------- | --- | --- | --- | --- |
+| Crank Style | Teensy Board | Screen Type | Secondary Audio | LED/Accessory Pedal? | Version | Branch | ZIP Download |
+| --- | ----------- | --------- | --- | --- | --- | --- | --- |
 | | | | | | |
-| Optical | Teensy4.1 | "White" OLED | **MIDI-OUT, Trigger, Tsunami** | **2.0rc2** | [main](https://github.com/bazmonk/digigurdy-baz/tree/main) | https://github.com/bazmonk/digigurdy-baz/archive/refs/heads/main.zip |
+| Optical | Teensy4.1 | "White" OLED | **MIDI-OUT, Trigger, Tsunami** | LED, Pedal (MIDI only) | **2.0rc5** | [main](https://github.com/bazmonk/digigurdy-baz/tree/main) | https://github.com/bazmonk/digigurdy-baz/archive/refs/heads/main.zip |
 | | | | | | | |
-| Motor | Teensy3.5 | "White" and "Blue" OLED | 1.4.1 | MIDI-OUT | [v1.4.1](https://github.com/bazmonk/digigurdy-baz/tree/v1.4.1) | https://github.com/bazmonk/digigurdy-baz/archive/refs/heads/v1.4.1.zip |
-| Motor | Teensy4.1 | "White" OLED | 1.4.1 | MIDI-OUT | [v1.4.1](https://github.com/bazmonk/digigurdy-baz/tree/v1.4.1) | https://github.com/bazmonk/digigurdy-baz/archive/refs/heads/v1.4.1.zip |
+| Motor | Teensy3.5 | "White" and "Blue" OLED | 1.4.1 | MIDI-OUT  | None | [v1.4.1](https://github.com/bazmonk/digigurdy-baz/tree/v1.4.1) | https://github.com/bazmonk/digigurdy-baz/archive/refs/heads/v1.4.1.zip |
+| Motor | Teensy4.1 | "White" OLED | 1.4.1 | MIDI-OUT | None | [v1.4.1](https://github.com/bazmonk/digigurdy-baz/tree/v1.4.1) | https://github.com/bazmonk/digigurdy-baz/archive/refs/heads/v1.4.1.zip |
 
 ## Installing/Upgrading your Digigurdy
 
