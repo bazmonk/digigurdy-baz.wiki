@@ -24,7 +24,7 @@ For Macs, the Teensyduino software has the Arduino portion built-in.  For MacOS 
 
 https://www.pjrc.com/teensy/td_157/Teensyduino_MacOS_Catalina.zip
 
-Older versions are available on the main link above.
+Newer versions are available on the main link above.  Versions 157 and above should work (if you find a newer version doesn't work, [let me know!](https://github.com/bazmonk/digigurdy-baz/issues)).
 
 ## Download the new software
 
