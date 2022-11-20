@@ -12,11 +12,11 @@ These are the latest builds available pre-compiled.  The builds are `.hex` files
 
 | Crank Style | Teensy Board | Screen Type | Secondary Audio | LED/Accessory Pedal? | Version | Branch | ZIP Download |
 | --- | ----------- | --------- | --- | --- | --- | --- | --- |
-| | | | | | |
-| Optical | Teensy4.1 | "White" OLED | **MIDI-OUT, Trigger, Tsunami** | LED, Pedal (MIDI only) | **2.0rc5** | [main](https://github.com/bazmonk/digigurdy-baz/tree/main) | https://github.com/bazmonk/digigurdy-baz/archive/refs/heads/main.zip |
-| | | | | | | |
-| Motor | Teensy3.5 | "White" and "Blue" OLED | 1.4.1 | MIDI-OUT  | None | [v1.4.1](https://github.com/bazmonk/digigurdy-baz/tree/v1.4.1) | https://github.com/bazmonk/digigurdy-baz/archive/refs/heads/v1.4.1.zip |
-| Motor | Teensy4.1 | "White" OLED | 1.4.1 | MIDI-OUT | None | [v1.4.1](https://github.com/bazmonk/digigurdy-baz/tree/v1.4.1) | https://github.com/bazmonk/digigurdy-baz/archive/refs/heads/v1.4.1.zip |
+| | | | | | | | |
+| Optical | Teensy4.1 | "White" OLED | **MIDI-OUT, Trigger, Tsunami** | LED, **Pedal (MIDI only)** | **2.0rc5** | [main](https://github.com/bazmonk/digigurdy-baz/tree/main) | https://github.com/bazmonk/digigurdy-baz/archive/refs/heads/main.zip |
+| | | | | | | | | 
+| Motor | Teensy3.5 | "White" and "Blue" OLED | MIDI-OUT | None | 1.4.1 | [v1.4.1](https://github.com/bazmonk/digigurdy-baz/tree/v1.4.1) | https://github.com/bazmonk/digigurdy-baz/archive/refs/heads/v1.4.1.zip |
+| Motor | Teensy4.1 | "White" OLED | MIDI-OUT | None | 1.4.1 | [v1.4.1](https://github.com/bazmonk/digigurdy-baz/tree/v1.4.1) | https://github.com/bazmonk/digigurdy-baz/archive/refs/heads/v1.4.1.zip |
 
 ## Installing/Upgrading your Digigurdy
 
