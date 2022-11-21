@@ -97,7 +97,7 @@ If you are using a Super Tsunami or WAV Trigger in your gurdy (if you don't know
   * EX1 opens the pause menu during play
   * EX2 cycles through melody string muting combinations
   * EX3 cycles through drone/trompette muting combinations
-* **Auto-crank** (a.k.a. the "big button") - This button activates the strings on/off if you were cranking.
+* **Auto-crank** (a.k.a. the "big button") - This button activates the strings on/off as if you were cranking.
 * **Buzz Sensitivity** - This knob adjusts how quickly you need to crank to generate a trompette buzz/coup.  It may have an LED on it that lights up when you're buzzing (pre-accessory pedal units had these).
 
 ### Key Combinations
