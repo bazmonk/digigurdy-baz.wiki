@@ -116,7 +116,7 @@ Upon startup you'll need to load or choose a tuning to use.  More on that below.
 
 After connecting to your MIDI sampler, you're ready to go!  It works like a (convenient, in-tune) hurdy gurdy 😄.  Crank-on or hit the `auto-crank` button to play.  By default the current note being played by the (high) melody string is displayed on-screen along with the note on a treble-clef staff.  When not playing, a status screen shows your current transpose, capo, tuning, and any muted strings.  
 
-If you're using the crank, the volume will vary slightly according to how fast you crank (like an actual gurdy would).  Cranking very fast will cause the buzz/coup to activate.  At any time you can adjust the sensitivity of the buzzing with the knob.  With the knob cranked all the way "up", buzzing is effectively disabled.
+If you're using the crank, the volume will vary slightly according to how fast you crank (like an actual gurdy would).  Cranking very fast will cause the buzz/coup to activate.  At any time you can adjust the sensitivity of the buzzing with the knob.  With the knob turned fully clockwise (lowest sensitivity), buzzing is effectively disabled.
 
 If you are using a vibrato accessory pedal and it's turned on (see the "Other Options" section below), this will adjust the intensity of the modulation effect of your MIDI sampler, which in BS-16i produces a vibrato effect on the melody string channels.
 
