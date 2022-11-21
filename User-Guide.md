@@ -4,6 +4,29 @@ This is the general setup and use guide for the Digigurdy.
 
 _(This guide covers version 2.0 of the code.  Some features may not be present--or may have changed--since the last update of this doc.)_
 
+- [Digigurdy User Guide](#digigurdy-user-guide)
+  * [Getting Started](#getting-started)
+    + [Installation](#installation)
+    + [Power](#power)
+    + [First-time Startup](#first-time-startup)
+    + [MIDI Setup](#midi-setup)
+      - [BS-16i](#bs-16i)
+      - [Soundfonts](#soundfonts)
+      - [MIDI Channels](#midi-channels)
+    + [Tsunami/Trigger Support (Experimental)](#tsunami-trigger-support--experimental-)
+  * [Controls](#controls)
+    + [Key Combinations](#key-combinations)
+  * [Play](#play)
+  * [The Pause Menu](#the-pause-menu)
+    + [Load](#load)
+    + [Save](#save)
+    + [Tuning](#tuning)
+      - [Guided Tuning](#guided-tuning)
+      - [Manual Tuning](#manual-tuning)
+      - [Volume](#volume)
+    + [Other Options](#other-options)
+  * [Startup Menu](#startup-menu)
+
 ## Getting Started
 
 ### Installation
@@ -144,7 +167,9 @@ Miscellaneous options are available here:
 * Accessory Pedal - if your gurdy supports an accessory pedal jack, you can activate it here.  This is off by default every time you turn your gurdy on, because it will cause strange behavior if activated without a pedal plugged in.  If you don't have pedal suport compiled in to your version of the code, this option won't appear.
 * About Digigurdy - the title/about screen, as well as a simple thank-you screen to people that have particularly helped on this project.  Click the `X` button to move through the screens.
 
-### Startup Menu
+***
+
+## Startup Menu
 
 When you first turn on the gurdy, the startup screen has its own Other Options menu with startup-only options:
 * Clear EEPROM - this clears all save slots and sets the EX buttons and various persistent options back to defaults.  This is also recommended after updating your Digigurdy code, because changes may have been made to the memory structure.
