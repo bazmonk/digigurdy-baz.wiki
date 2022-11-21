@@ -156,7 +156,9 @@ This gives you full control of the tuning of all four strings and the buzz sound
 
 #### Volume
 
-All six channels can be volume-adjusted independently.  This is the MIDI volume (a number between 0 and 127), which is separate from the channel volume (how loud that channel _could_ possibly be at max MIDI volume) in BS-16i or MIDI sampler.  The default used here is 70.  
+All six channels can be volume-adjusted independently.  This is the MIDI volume (a number between 0 and 127), which is separate from the channel volume (how loud that channel _could_ possibly be at max MIDI volume) in BS-16i or MIDI sampler.  The default used here is 70.
+
+If your MIDI sampler gives you volume control, you usually won't have to adjust this volume.
 
 ### Other Options
 
