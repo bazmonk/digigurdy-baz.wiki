@@ -151,8 +151,7 @@ When you first turn on the gurdy, the startup screen has its own Other Options m
 * Playing Screen - while playing, by default the current melody note and a staff is displayed.  The staff can be optionally turned off here. 
  This setting persists across reboots.
 * Scene Control - BS-16i allows you to save your settings into profiles called "scenes".  This is handy for having a setup for a gurdy sound, a setup for a bagpipe or some other instrument, a setting for particular music, and so on.  BS-16i can be configured to switch between these scenes automatically when it receives a particular MIDI signal.  If scene control is turned on, the Digigurdy will send this signal when switching to a saved or preset tuning.  By setting this up, you can automatically switch between "instruments" or whole setups by simply selecting your tuning.  This setting persists across reboots.
-  * How it works:
-  * In BS-16i, create a "scene".  Choose the instruments and effects you want, etc.
+  * How it works: in BS-16i, create a "scene".  Choose the instruments and effects you want, etc.
   * Under the Settings->Scenes->Assignment menu, assign it to a number.  0-3 correspond with the four preset tunings on the digigurdy, and tunings 4-7 correspond with the four saved tuning slots.
   * Under Settings->CoreMIDI, turn on the "Switch Scenes with Program Change" feature.  You can either use Omni, or Channel 1 (digigurdy will send on channel 1).
   * Finally, in the Digigurdy options screen, enable Scene Control.
