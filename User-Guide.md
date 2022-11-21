@@ -27,6 +27,8 @@ _(This guide covers version 2.0 of the code.  Some features may not be present--
     + [Other Options](#other-options)
   * [Startup Menu](#startup-menu)
 
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>(Generated with markdown-toc)</a></i></small>
+
 ## Getting Started
 
 ### Installation
