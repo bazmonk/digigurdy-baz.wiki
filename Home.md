@@ -20,7 +20,7 @@ Refer here for help compiling, installing, and using this code on your Digigurdy
 
 ### Latest Builds
 
-**NOTE: The versions below (especially the testing version) are _not_ necessarily the latest versions.  It's just the latest version with pre-compiled builds available.**
+**NOTE: The versions below (especially the testing version) are _not_ necessarily the latest versions.  They're just the latest version with pre-compiled builds available.**
 
 These are the latest builds available pre-compiled.  The builds are `.hex` files in the `/builds` folder in these branches of the repository.  Simply download the ZIP file here as-needed, extract it on your computer, and find the builds folder in it.
 
