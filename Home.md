@@ -27,8 +27,9 @@ These are the latest builds available pre-compiled.  The builds are `.hex` files
 | Crank Style | Teensy Board | Screen Type | Secondary Audio | LED/Accessory Pedal? | Version | Branch | ZIP Download |
 | --- | ----------- | --------- | --- | --- | --- | --- | --- |
 | | | | | | | | |
-| Optical | Teensy4.1 | "White" OLED | **MIDI-OUT, Trigger, Tsunami** | LED, **Pedal (MIDI only)** | **2.0.0** | [main](https://github.com/bazmonk/digigurdy-baz/tree/main) | https://github.com/bazmonk/digigurdy-baz/archive/refs/heads/main.zip |
-| Optical | Teensy4.1 | "White" OLED | MIDI-OUT | LED, Pedal (MIDI only) | **2.1.1** | [testing](https://github.com/bazmonk/digigurdy-baz/tree/testing) | https://github.com/bazmonk/digigurdy-baz/archive/refs/heads/testing.zip |
+| Optical | Teensy4.1 | "White" OLED | MIDI-OUT | LED, Pedal (MIDI only) | **2.2.0** | [main](https://github.com/bazmonk/digigurdy-baz/tree/main) | https://github.com/bazmonk/digigurdy-baz/archive/refs/heads/main.zip |
+| Optical | Teensy4.1 | "White" OLED | MIDI-OUT, Trigger, Tsunami | LED, Pedal (MIDI only) | **2.0.0** | [main](https://github.com/bazmonk/digigurdy-baz/tree/main) | https://github.com/bazmonk/digigurdy-baz/archive/refs/heads/main.zip |
+| Optical | Teensy4.1 | "White" OLED | MIDI-OUT | LED, Pedal (MIDI only) | **2.2.0** | [testing](https://github.com/bazmonk/digigurdy-baz/tree/testing) | https://github.com/bazmonk/digigurdy-baz/archive/refs/heads/testing.zip |
 | | | | | | | | |
 | Motor | Teensy3.5 | "White" and "Blue" OLED | MIDI-OUT | None | 1.4.1 | [v1.4.1](https://github.com/bazmonk/digigurdy-baz/tree/v1.4.1) | https://github.com/bazmonk/digigurdy-baz/archive/refs/heads/v1.4.1.zip |
 | Motor | Teensy4.1 | "White" OLED | MIDI-OUT | None | 1.4.1 | [v1.4.1](https://github.com/bazmonk/digigurdy-baz/tree/v1.4.1) | https://github.com/bazmonk/digigurdy-baz/archive/refs/heads/v1.4.1.zip |

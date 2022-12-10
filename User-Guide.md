@@ -2,7 +2,7 @@
 
 This is the general setup and use guide for the Digigurdy.
 
-_(This guide covers version 2.0 of the code.  Some features may not be present--or may have changed--since the last update of this doc.)_
+_(This guide covers version 2.2.0 of the code.  Some features may not be present--or may have changed--since the last update of this doc.)_
 
 - [Digigurdy User Guide](#digigurdy-user-guide)
   * [Getting Started](#getting-started)
@@ -169,9 +169,27 @@ If your MIDI sampler gives you volume control, you usually won't have to adjust 
 Miscellaneous options are available here:
 
 * EX Button Configuration - the three `EX` buttons can be configured to open the pause menu or mute strings in various ways (which may be useful to bring the drone string in and out during play, for example).  These settings are saved immediately and persist over reboots, and are separate from the tuning save slots.
+* Screen Configuration - see below.
 * Buzz LED - if your gurdy supports and uses the LED buzz/coup indicator, you can turn it on or off here.  This is also a persistent setting.  If you don't have LED support compiled in to your version of the code, this option won't appear at all.
 * Accessory Pedal - if your gurdy supports an accessory pedal jack, you can activate it here.  This is off by default every time you turn your gurdy on, because it will cause strange behavior if activated without a pedal plugged in.  If you don't have pedal suport compiled in to your version of the code, this option won't appear.
 * About Digigurdy - the title/about screen, as well as a simple thank-you screen to people that have particularly helped on this project.  Click the `X` button to move through the screens.
+
+#### Screen Configuration
+
+New in v2.2.0 are improved configuration options for the display:
+
+* Notation - choose between different note/pitch notations:
+  * Scientific/ABC - middle C = C4.
+  * Solfege/DoReMi - "fixed-do" solfrege, Middle C displays as "Do4".
+  * Combo - notes are printed in both notations.  Middle C displays as "C4/DO4".
+* Enable/Disable Buzz Indicator - if enabled, a thin rectangle border will flash on the screen when a buzz is occurring.  This is a persistent setting and acts as an alternative to the buzz LED feature for models without one.
+* Choose Play Screen - choose between six displays while the gurdy is playing:
+  * A large (ABC) note bitmap + a staff showing the note
+  * A large printed text note (matches notation) + a staff
+  * Only the note bitmap, centered
+  * Only the printed note, centered
+  * Only the staff, centered
+  * Blank
 
 ***
 
@@ -179,8 +197,6 @@ Miscellaneous options are available here:
 
 When you first turn on the gurdy, the startup screen has its own Other Options menu with startup-only options:
 * Clear EEPROM - this clears all save slots and sets the EX buttons and various persistent options back to defaults.  This is also recommended after updating your Digigurdy code, because changes may have been made to the memory structure.
-* Playing Screen - while playing, by default the current melody note and a staff is displayed.  The staff can be optionally turned off here. 
- This setting persists across reboots.
 * Scene Control - BS-16i allows you to save your settings into profiles called "scenes".  This is handy for having a setup for a gurdy sound, a setup for a bagpipe or some other instrument, a setting for particular music, and so on.  BS-16i can be configured to switch between these scenes automatically when it receives a particular MIDI signal.  If scene control is turned on, the Digigurdy will send this signal when switching to a saved or preset tuning.  By setting this up, you can automatically switch between "instruments" or whole setups by simply selecting your tuning.  This setting persists across reboots.
   * How it works: in BS-16i, create a "scene".  Choose the instruments and effects you want, etc.
   * Under the Settings->Scenes->Assignment menu, assign it to a number.  0-3 correspond with the four preset tunings on the gurdy, and tunings 4-7 correspond with the four saved tuning slots.
