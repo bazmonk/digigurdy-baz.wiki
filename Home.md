@@ -37,3 +37,9 @@ These are the latest builds available pre-compiled.  The builds are `.hex` files
 * [Building Digigurdy-baz manually](install-from-source) - notes for compiling the source code yourself
 
 Branches can be downloaded as zip files (the green "Code" button on each branch page), but if you're going to be compiling the code I recommend you pull the git repository yourself, especially if you want to submit changes (pull requests).
+
+## Hardware SPI
+
+Beginning with version 2.2, your Digi-gurdy _must_ be wired up to use hardware-accelerated SPI for your screen.  Digi-gurdies before December, 2022 are not wired up by default for this, and will need to be re-wired to use versions beyond 2.0.
+
+[See here for more information.](hardware-spi)
