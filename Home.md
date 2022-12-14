@@ -28,7 +28,7 @@ These are the latest builds available pre-compiled.  The builds are `.hex` files
 | --- | ----------- | --------- | --- | --- | --- | --- | --- |
 | Optical | Teensy4.1 - HW SPI | "White" and "Blue" OLED | MIDI-OUT | LED, Pedal (MIDI only) | **2.2.1** | [main](https://github.com/bazmonk/digigurdy-baz/tree/main) | https://github.com/bazmonk/digigurdy-baz/archive/refs/heads/main.zip |
 | Optical | Teensy4.1 - SW SPI | "White" OLED | MIDI-OUT, Trigger, Tsunami | LED, Pedal (MIDI only) | 2.0.0 | [main](https://github.com/bazmonk/digigurdy-baz/tree/2.0.0) | https://github.com/bazmonk/digigurdy-baz/archive/refs/heads/2.0.0.zip |
-| LEGACY VERSIONS | 
+| LEGACY VERSIONS |
 | Motor | Teensy3.5 | "White" and "Blue" OLED | MIDI-OUT | None | 1.4.1 | [v1.4.1](https://github.com/bazmonk/digigurdy-baz/tree/v1.4.1) | https://github.com/bazmonk/digigurdy-baz/archive/refs/heads/v1.4.1.zip |
 | Motor | Teensy4.1 | "White" OLED | MIDI-OUT | None | 1.4.1 | [v1.4.1](https://github.com/bazmonk/digigurdy-baz/tree/v1.4.1) | https://github.com/bazmonk/digigurdy-baz/archive/refs/heads/v1.4.1.zip |
 
@@ -40,6 +40,6 @@ Branches can be downloaded as zip files (the green "Code" button on each branch 
 
 ## Hardware SPI
 
-Beginning with version 2.2, your Digi-gurdy _must_ be wired up to use hardware-accelerated SPI for your screen.  Digi-gurdies before December, 2022 are not wired up by default for this, and will need to be re-wired to use versions beyond 2.0.
+Beginning with version 2.2, your Digi-Gurdy _must_ be wired up to use hardware-accelerated SPI for your screen.  Digi-Gurdies before December, 2022 are not wired up by default for this, and will need to be re-wired to use versions beyond 2.0.
 
 [See here for more information.](hardware-spi)
