@@ -18,7 +18,7 @@ Your screen (especially if you source your own) may use the alternate names belo
 | MOSI | SDA, DATA | 9 | **11** |
 | CS | | 12 | **10** |
 | DC | | 11 | **9** |
-| RESET | | 13 | **38** |
+| RESET | RST | 13 | **38** |
 
 ## Rewiring
 
