@@ -20,6 +20,9 @@ Your screen (especially if you source your own) may use the alternate names belo
 | DC | | 11 | **9** |
 | RESET | RST | 13 | **38** |
 
+_Note: if your screen has an 8th pin called something like "3Vo", this is for voltage coming **out** of the screen.  We don't use this at all. 
+ The Adafruit "white" screens are known to have this, for example._
+
 ## Rewiring
 
 John Dingley has produced [**a video**](https://youtu.be/V-M0htsq2wU) which outlines what is required to re-wire an existing Digi-Gurdy.  This process requires some light soldering (one new wire, one contact), and some short male-to-female jumper wires to rearrange the existing ones.
