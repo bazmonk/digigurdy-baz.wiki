@@ -2,7 +2,7 @@
 
 Starting with version 2.2 of this code, in an effort to support additional OLED screens and bring new features, graphics support has migrated from the "default" Adafruit-GFX library to [U8g2](https://github.com/olikraus/u8g2/wiki).  Versions of the Digi-gurdy prior to this used a non-standard pin layout for the screen, and run their screen in "software" mode.  This has proven too slow with the new graphical elements.  
 
-**In order to support the on-board graphics card of the Teensy unit, the wiring to the screen must be altered on exiting Digi-gurdies.  v2.2+ requires it.**
+**In order to support the on-board graphics card of the Teensy unit, the wiring to the screen must be altered on exiting Digi-Gurdies.  v2.2+ requires it.**
 
 **Units produced by John Dingley as of mid-December 2022 will come wired for "hardware" SPI as outlined below.**
 
@@ -22,7 +22,7 @@ Your screen (especially if you source your own) may use the alternate names belo
 
 ## Rewiring
 
-John Dingley has produced [**a video**](https://youtu.be/V-M0htsq2wU) which outlines what is required to re-wire an existing Digi-gurdy.  This process requires some light soldering (one new wire, one contact), and some short male-to-female jumper wires to rearrange the existing ones.
+John Dingley has produced [**a video**](https://youtu.be/V-M0htsq2wU) which outlines what is required to re-wire an existing Digi-Gurdy.  This process requires some light soldering (one new wire, one contact), and some short male-to-female jumper wires to rearrange the existing ones.
 
 ## Caveats
 
