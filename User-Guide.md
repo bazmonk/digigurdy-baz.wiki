@@ -2,7 +2,7 @@
 
 This is the general setup and use guide for the Digigurdy.
 
-_(This guide covers version 2.2.0 of the code.  Some features may not be present--or may have changed--since the last update of this doc.)_
+_(This guide covers version 2.3 of the code.  Some features may not be present--or may have changed--since the last update of this doc.)_
 
 - [Digigurdy User Guide](#digigurdy-user-guide)
   * [Getting Started](#getting-started)
@@ -63,6 +63,8 @@ The Digigurdy is a MIDI controller.  It connects to a MIDI sampler/synthesizer (
 
 It's **not recommended to use Bluetooth headphones/earbuds for playing.**  You'll find that the delay is noticeable.  MIDI is _very_ little data compared to audio, and that's why Bluetooth MIDI works with hardly any delay, but audio doesn't.  You're welcome to try, and there are low-latency codecs, but in my experience they either aren't low enough or the audio quality is poor (low-latency audio is a gaming feature).  I find wired headphones to my phone in my pocket along with Bluetooth MIDI to be the simplest, most-wireless solution.
 
+It has been reported by at least one user that AirPods with and Apple device is low enough in latency to be acceptable.  Your mileage may vary!
+
 #### BS-16i
 
 The closest thing Digigurdy has to a "standard" MIDI sampler is BS-16i, available for iOS.  It offers lots of features and it's inexpensive and works nicely with Bluetooth MIDI or USB.
@@ -84,26 +86,30 @@ The Digigurdy uses these channels:
 1. Buzz
 1. Key-click
 
-### Tsunami/Trigger Support (Experimental)
+### Tsunami/Trigger Support
 
-If you are using a Super Tsunami or WAV Trigger in your gurdy (if you don't know what this is, ignore it 😉), you'll probably have this _instead_ of a MIDI socket.  This gives you an audio socket on your gurdy to give you sound directly, at the loss of the extra control a separate MIDI app/sampler provides.  Not all features work with it at the moment, and support for these is still considered experimental.
+If you are using a Super Tsunami or WAV Trigger in your gurdy, you'll probably have this _instead_ of a MIDI socket.  This gives you an audio socket on your gurdy to give you sound directly, at the loss of the extra control a separate MIDI app/sampler provides.
+
+On this repository are zip files for the Tsunami and Trigger, which contain the wav files and configuration files necessary for it work.  To install them, remove the microSD card from the Tsunami/Trigger, attach it to computer, delete every file on the card, and copy the contents of the `mono` or `stereo` folder inside the zip file (whichever one is there) directly onto the microSD card.  Don't copy the mono/stereo directory itself, just the contents inside it.  Then eject the card and re-insert it into the Tsunami/Trigger board.
 
 ***
 
 ## Controls
+
+Not all Digi-Gurdies have all of the buttons shown here (they are mentioned below).  Don't worry!  See the next section for "hidden" key combinations which give you access to many of them.  All of the options are available to you whether or not you have these extra keys, either as keycombos or from the pause menu.
 
 ![keybox pic](https://raw.githubusercontent.com/wiki/bazmonk/digigurdy-baz/keys.jpeg)
 
 * **1-6 Keys** - For selecting menu items
 * **X Key** - This backs out of most menus
 * **A & B Keys** - These are used in the pause menu, and also for the key combos below
-* **Tpose Up/Down, Capo** - During play these are for transposing the strings and cycling through capo options (more on those options below)
-* **EX1-EX3** - These buttons have configurable behavior, but by default:
+* **Tpose Up/Down, Capo** _(the earliest models do not have these buttons)_ - During play these are for transposing the strings and cycling through capo options (more on those options below)
+* **EX1-EX3** _(geared-crank models do not have these buttons)_ - These buttons have configurable behavior, but by default:
   * EX1 opens the pause menu during play
   * EX2 cycles through melody string muting combinations
   * EX3 cycles through drone/trompette muting combinations
 * **Auto-crank** (a.k.a. the "big button") - This button activates the strings on/off as if you were cranking.
-* **Buzz Sensitivity** - This knob adjusts how quickly you need to crank to generate a trompette buzz/coup.  It may have an LED on it that lights up when you're buzzing (pre-accessory pedal units had these).
+* **Buzz Sensitivity** _(portable models without cranks don't have this)_ - This knob adjusts how quickly you need to crank to generate a trompette buzz/coup.  It may have an LED on it that lights up when you're buzzing (pre-accessory pedal units had these).
 
 ### Key Combinations
 
@@ -117,17 +123,21 @@ There are "secret" keybox key combinations which were used on older models that 
 
 ## Play
 
+If you have a geared crank, after the startup screens, the gurdy will detect if the crank is attached.  Do not move the crank during this, as it may disrupt the test.  If you do, you can re-run the detection again from the pause menu.
+
 Upon startup you'll need to load or choose a tuning to use.  More on that below.
 
-After connecting to your MIDI sampler, you're ready to go!  It works like a (convenient, in-tune) hurdy gurdy 😄.  Crank-on or hit the `auto-crank` button to play.  By default the current note being played by the (high) melody string is displayed on-screen along with the note on a treble-clef staff.  When not playing, a status screen shows your current transpose, capo, tuning, and any muted strings.  
+After connecting to your MIDI sampler (or attaching a speaker to your Tsunami audio output socket), you're ready to go!  It works like a (convenient, in-tune) hurdy gurdy 😄.  Crank-on or hit the `auto-crank` button to play.  By default the current note being played by the (high) melody string is displayed on-screen along with the note on a treble-clef staff.  When not playing, a status screen shows your current transpose, capo, tuning, and any muted strings.  
 
-If you're using the crank, the volume will vary slightly according to how fast you crank (like an actual gurdy would).  Cranking very fast will cause the buzz/coup to activate.  At any time you can adjust the sensitivity of the buzzing with the knob.  With the knob turned fully clockwise (lowest sensitivity), buzzing is effectively disabled.
+_(Optical cranks only:)_ If you're using the crank, the volume will vary slightly according to how fast you crank (like an actual gurdy would).
 
-If you are using a vibrato accessory pedal and it's turned on (see the "Other Options" section below), this will adjust the intensity of the modulation effect of your MIDI sampler, which in BS-16i produces a vibrato effect on the melody string channels.
+Cranking very fast will cause the buzz/coup to activate.  At any time you can adjust the sensitivity of the buzzing with the knob.  With the knob turned fully clockwise (lowest sensitivity), buzzing is effectively disabled.
+
+_(Only post-Nov. 2022 gurdies include an accessory socket)_ If you are using a vibrato accessory pedal and it's turned on (see the "Other Options" section below), this will adjust the intensity of the modulation effect of your MIDI sampler, which in BS-16i produces a vibrato effect on the melody string channels.
 
 During play you can adjust the string transposition with the `Tpose` buttons (or the key combo) by semitones (half-steps) one octave up and down from the tuning you chose.  You can also capo the drone/trompette strings up by one or two whole steps (much like real capos on a gurdy would allow) with the `Capo` button or key combo.
 
-EX button options are also available during play, such as muting certain strings on-the-fly.
+EX button options are also available during play, such as muting certain strings on-the-fly. _(Optical crank models only)_
 
 The pause menus can be accessed by pressing `X+A`, or possibly an EX button (`EX1` by default).  Any notes being played will stop.
 
@@ -165,11 +175,14 @@ All six channels can be volume-adjusted independently.  This is the MIDI volume 
 
 If your MIDI sampler gives you volume control, you usually won't have to adjust this volume.
 
+_(Tsunami/Trigger models:)_ volume control applies to the Tsunami as well.  Internally the 0-127 volume choice is converted to the values Tsunami uses automatically.  Volume 112 is line-level output (as loud as the WAV file actually is).  Higher than that is over-driven.
+
 ### Other Options
 
 Miscellaneous options are available here:
 
 * EX Button Configuration - the three `EX` buttons can be configured to open the pause menu or mute strings in various ways (which may be useful to bring the drone string in and out during play, for example).  These settings are saved immediately and persist over reboots, and are separate from the tuning save slots.
+  * **Geared-crank models:** instead of this option, there will be an option to re-run the crank detection routine.  If you want to dock/un-dock your gurdy from the body, detach/attach it and then select this option.
 * Screen Configuration - see below.
 * Buzz LED - if your gurdy supports and uses the LED buzz/coup indicator, you can turn it on or off here.  This is also a persistent setting.  If you don't have LED support compiled in to your version of the code, this option won't appear at all.
 * Accessory Pedal - if your gurdy supports an accessory pedal jack, you can activate it here.  This is off by default every time you turn your gurdy on, because it will cause strange behavior if activated without a pedal plugged in.  If you don't have pedal suport compiled in to your version of the code, this option won't appear.
