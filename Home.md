@@ -10,6 +10,8 @@ Refer here for help compiling, installing, and using this code on your Digigurdy
 
 * [Digigurdy User Guide](https://github.com/bazmonk/digigurdy-baz/wiki/User-Guide) - setup, operation, and general use
 
+* [Quick Start Guide](Quick-Start-Guide.md) - UNDER CONSTRUCTION
+
 ## Installing/Upgrading your Digigurdy
 
 * [Updating your Digigurdy (with pre-compiled code)](install-by-hex) - how to install the "builds" listed below to upgrade the software on your gurdy without having to compile it yourself.  Here's a video of the process:
