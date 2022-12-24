@@ -1,1 +1,3 @@
-#This is for David to mess with
+# Quick Start Guide
+
+Have at it, Dave!
