@@ -10,7 +10,7 @@ Refer here for help compiling, installing, and using this code on your Digigurdy
 
 * [Digigurdy User Guide](https://github.com/bazmonk/digigurdy-baz/wiki/User-Guide) - setup, operation, and general use
 
-* [Quick Start Guide](Quick-Start-Guide.md) - UNDER CONSTRUCTION
+* [Quick Start Guide](Quick-Start-Guide) - UNDER CONSTRUCTION
 
 ## Installing/Upgrading your Digigurdy
 
