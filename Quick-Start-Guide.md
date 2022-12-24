@@ -1,1 +1,1 @@
-# This is for you, Dave!
+Or how do I do cool stuff without having to read all the techie stuff..
