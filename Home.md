@@ -45,3 +45,9 @@ Branches can be downloaded as zip files (the green "Code" button on each branch 
 Beginning with version 2.2, your Digi-Gurdy _must_ be wired up to use hardware-accelerated SPI for your screen.  Digi-Gurdies before December, 2022 are not wired up by default for this, and will need to be re-wired to use versions beyond 2.0.
 
 [See here for more information.](hardware-spi)
+
+## [Full Code Documentation](https://bazmonk.github.io/digigurdy-baz/html/index.html) **(New!!!)**
+
+See [here](https://bazmonk.github.io/digigurdy-baz/html/index.html) for auto-generated documentation for every class and function used in the code, as well as all configuration variables.  Anyone interested in modifying or reconfiguring the code should check it out!
+
+* These docs will stay synchronized with the testing-branch version of them.  They are also in the repository itself, in the `docs/html/` directory.  
