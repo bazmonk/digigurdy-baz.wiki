@@ -117,7 +117,9 @@ There are "secret" keybox key combinations which were used on older models that 
 
 * **`X + A`** opens up the pause menu during play
 * **`X + B`** cycles through capo options
-* **`X + T-UP/DOWN`** transposes up/down
+* **`1 + T-UP/DOWN`** transposes up/down
+* **`X + T-UP/DOWN`** volume up/down
+
 
 ***
 
