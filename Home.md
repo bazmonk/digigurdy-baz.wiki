@@ -10,7 +10,7 @@ Refer here for help compiling, installing, and using this code on your Digigurdy
 
 * [Digigurdy User Guide](https://github.com/bazmonk/digigurdy-baz/wiki/User-Guide) - setup, operation, and general use
 
-* [Quick Start Guide](Quick-Start-Guide) - UNDER CONSTRUCTION by David aka Gubbledenut
+* [Quick Start Guide (Under Construction)](Quick-Start-Guide) - by David aka Gubbledenut
 
 ## Installing/Upgrading your Digigurdy
 
@@ -30,6 +30,7 @@ These are the latest builds available pre-compiled.  The builds are `.hex` files
 | --- | ----------- | --------- | --- | --- | --- | --- | --- |
 | Optical,Geared | Teensy3.5,4.1 - HW SPI | "White" OLED | MIDI-OUT | LED (Optical only), Pedal (MIDI only) | **2.3.1** | [testing](https://github.com/bazmonk/digigurdy-baz/tree/main) | https://github.com/bazmonk/digigurdy-baz/archive/refs/heads/testing.zip |
 | LEGACY VERSIONS |
+| Crank | Teensy3.5 - SW SPI | "Blue"(3.5 only) OLED | Tsunami(3.5) | No | 2.0.23 | [2.0.0](https://github.com/bazmonk/digigurdy-baz/tree/2.0.0) | https://github.com/bazmonk/digigurdy-baz/archive/refs/heads/2.0.0.zip |
 | Optical, Crank | Teensy3.5,4.1 - SW SPI | "White" and "Blue"(3.5 only) OLED | MIDI-OUT, Tsunami(3.5) | LED (Optical Only, Pedal (MIDI only) | 2.0.22 | [2.0.0](https://github.com/bazmonk/digigurdy-baz/tree/2.0.0) | https://github.com/bazmonk/digigurdy-baz/archive/refs/heads/2.0.0.zip |
 | Motor | Teensy3.5 | "White" and "Blue" OLED | MIDI-OUT | None | 1.4.1 | [v1.4.1](https://github.com/bazmonk/digigurdy-baz/tree/v1.4.1) | https://github.com/bazmonk/digigurdy-baz/archive/refs/heads/v1.4.1.zip |
 | Motor | Teensy4.1 | "White" OLED | MIDI-OUT | None | 1.4.1 | [v1.4.1](https://github.com/bazmonk/digigurdy-baz/tree/v1.4.1) | https://github.com/bazmonk/digigurdy-baz/archive/refs/heads/v1.4.1.zip |
