@@ -24,6 +24,7 @@ _(This guide covers version 2.3 of the code.  Some features may not be present--
       - [Guided Tuning](#guided-tuning)
       - [Manual Tuning](#manual-tuning)
       - [Volume](#volume)
+      - [The Secret Fun Menu](#the-secret-fun-menu)
     + [Other Options](#other-options)
       - [Screen Configuration](#screen-configuration)
   * [Startup Menu](#startup-menu)
@@ -178,6 +179,10 @@ All six channels can be volume-adjusted independently.  This is the MIDI volume 
 If your MIDI sampler gives you volume control, you usually won't have to adjust this volume.
 
 _(Tsunami/Trigger models:)_ volume control applies to the Tsunami as well.  Internally the 0-127 volume choice is converted to the values Tsunami uses automatically.  Volume 112 is line-level output (as loud as the WAV file actually is).  Higher than that is over-driven.
+
+#### The Secret Fun Menu
+
+
 
 ### Other Options
 
