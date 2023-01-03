@@ -182,7 +182,11 @@ _(Tsunami/Trigger models:)_ volume control applies to the Tsunami as well.  Inte
 
 #### The Secret Fun Menu
 
+Pressing the "6" button from the main Tuning menu (there is no 6 option listed) gets you to my secret fun page!  Here you can add a second tone to any string, either a fourth, a fifth, or an octave below.  If you save to a slot while any of these are on, they will save to the slot as well.
 
+If you don't save to a slot, your settings here just go away when restarting.
+
+Are they useful?  I don't know.  Do they sound cool?  Some of them!  Are they fun to play with?  Sure!!!
 
 ### Other Options
 
