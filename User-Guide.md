@@ -24,6 +24,7 @@ _(This guide covers version 2.3 of the code.  Some features may not be present--
       - [Guided Tuning](#guided-tuning)
       - [Manual Tuning](#manual-tuning)
       - [Volume](#volume)
+      - [The Secret Fun Menu](#the-secret-fun-menu)
     + [Other Options](#other-options)
       - [Screen Configuration](#screen-configuration)
   * [Startup Menu](#startup-menu)
@@ -117,7 +118,9 @@ There are "secret" keybox key combinations which were used on older models that 
 
 * **`X + A`** opens up the pause menu during play
 * **`X + B`** cycles through capo options
-* **`X + T-UP/DOWN`** transposes up/down
+* **`1 + T-UP/DOWN`** transposes up/down
+* **`X + T-UP/DOWN`** volume up/down
+
 
 ***
 
@@ -176,6 +179,14 @@ All six channels can be volume-adjusted independently.  This is the MIDI volume 
 If your MIDI sampler gives you volume control, you usually won't have to adjust this volume.
 
 _(Tsunami/Trigger models:)_ volume control applies to the Tsunami as well.  Internally the 0-127 volume choice is converted to the values Tsunami uses automatically.  Volume 112 is line-level output (as loud as the WAV file actually is).  Higher than that is over-driven.
+
+#### The Secret Fun Menu
+
+Pressing the "6" button from the main Tuning menu (there is no 6 option listed) gets you to my secret fun page!  Here you can add a second tone to any string, either a fourth, a fifth, or an octave below.  If you save to a slot while any of these are on, they will save to the slot as well.
+
+If you don't save to a slot, your settings here just go away when restarting.
+
+Are they useful?  I don't know.  Do they sound cool?  Some of them!  Are they fun to play with?  Sure!!!
 
 ### Other Options
 
