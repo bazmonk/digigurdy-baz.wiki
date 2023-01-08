@@ -39,17 +39,18 @@ _(This guide covers version 2.4 of the code.  Some features may not be present--
 
 ### Installation
 
-If you're coming here to upgrade your digigurdy's code, head on [over here](https://github.com/bazmonk/digigurdy-baz/wiki/install-by-hex) for instructions on uploading one of the pre-compiled builds.  It's a pretty simple process with your computer, and there's even [a video from John Dingley](https://www.youtube.com/watch?v=XpZLFBAtYpw) walking through it.  
+If you're coming here to upgrade your Digi-Gurdy's code, head on [over here](https://github.com/bazmonk/digigurdy-baz/wiki/install-by-hex) for instructions on uploading one of the pre-compiled builds.  It's a pretty simple process with your computer, and there's even [a video from John Dingley](https://www.youtube.com/watch?v=XpZLFBAtYpw) walking through it.  
 
 ### Power
 
-The (post-October '22) digigurdies use a USB-B (the square-kind of plug that printers use) plug to attach to a USB power source.  This can be:
+The (post-October '22) gurdies use a USB-B (the square-kind of plug that printers use) plug to attach to a USB power source.  This can be:
 
 * The built-in battery - below the power socket is a power bank that accepts an _unprotected_ 18650 Li-ion battery.  You can unscrew the front plate holding the bank, and unscrew the access panel on the underside to install the battery.  The power bank itself charges via a standard microUSB cable.
 * A USB charger (e.g. for a phone) or your own USB battery (1A @ 5V should be plenty).
 * A tablet or phone (possibly with an adapter or on-the-go cable), computer, etc. that has a powered USB port.
+  * Trigger/Tsunami models: in testing a Digi-Gurdy with a Trigger running uses about 250mA of current.  This is too much for an iPad with a lightning connector to power.  They will work in MIDI mode but need to be powered a different way when using the built-in sampler.
 
-There's no on/off switch: powering it turns it on, and unplugging the power turns it off.
+There's no on/off switch: powering it turns it on, and unplugging the power turns it off.  _New in 2.4:_ the Trigger/Tsunami will power on and off depending on whether or not you're using it to save battery.
 
 ### First-time Startup
 
@@ -91,7 +92,9 @@ The Digigurdy uses these channels:
 
 ### Tsunami/Trigger Support
 
-If you are using a Super Tsunami or WAV Trigger in your gurdy, you'll probably have this _instead_ of a MIDI socket.  This gives you an audio socket on your gurdy to give you sound directly, at the loss of the extra control a separate MIDI app/sampler provides.
+If your gurdy has a Tsunami or Trigger wav sampler built-in, it can output audio directly to headphones or powered speakers.
+
+The Tsunami and Trigger supply _line-level audio_.  It is not powerful enough to run large speakers on its own and powered/amplified speakers are recommended for anything larger than headphones.
 
 On this repository are zip files for the Tsunami and Trigger, which contain the wav files and configuration files necessary for it work.  To install them, remove the microSD card from the Tsunami/Trigger, attach it to computer, delete every file on the card, and copy the contents of the `mono` or `stereo` folder inside the zip file (whichever one is there) directly onto the microSD card.  Don't copy the mono/stereo directory itself, just the contents inside it.  Then eject the card and re-insert it into the Tsunami/Trigger board.
 
@@ -195,13 +198,28 @@ Are they useful?  I don't know.  Do they sound cool?  Some of them (try the octa
 Miscellaneous options are available here:
 
 * Crank Detection (**Geared-crank models**) - select this to re-run the crank detection routine.  If you want to dock/un-dock your gurdy from the body, detach/attach it first and then select this option.
-* EX Button Configuration - the three `EX` buttons can be configured to open the pause menu or mute strings in various ways (which may be useful to bring the drone string in and out during play, for example).  These settings are saved immediately and persist over reboots, and are separate from the tuning save slots.
+* EX Button Configuration - see below.
 * Screen Configuration - see below.
-* Buzz LED - if your gurdy supports and uses the LED buzz/coup indicator, you can turn it on or off here.  This is also a persistent setting.  If you don't have LED support compiled in to your version of the code, this option won't appear at all.
-* Accessory Pedal - if your gurdy supports an accessory pedal jack, you can activate it here.  This is off by default every time you turn your gurdy on, because it will cause strange behavior if activated without a pedal plugged in.  If you don't have pedal suport compiled in to your version of the code, this option won't appear.
+* Input/Output Configuration - see below.
 * About Digigurdy - the title/about screen, as well as a simple thank-you screen to people that have particularly helped on this project.  Click the `X` button to move through the screens.
 
 #### EX Button Configuration
+
+The three `EX` buttons can be configured to perform a variety of different functions according to your need.  These settings are saved immediately and persist over reboots, and are separate from the tuning save slots.  Clearing EEPROM resets these settings.
+
+_New in 2.4:_ the transpose and capo buttons are also configurable buttons and show up as EX4, EX5, and EX6 in this menu.
+
+EX button functions available: 
+* Open the Pause Menu
+* Cycle through melody string muting combinations
+* Cycle through drone and trompette muting combinations
+* Toggle drone mute
+* Toggle trompette mute
+* Turn volume down
+* Turn volume up
+* Transpose down
+* Transpose up
+* Cycle through 0, +2, +4 semitone capo
 
 #### Screen Configuration
 
@@ -221,6 +239,10 @@ New in v2.2.0 are improved configuration options for the display:
   * Blank
 
 #### Input/Output Configuration
+
+* Secondary Output - in addition to USB MIDI, you can choose between a second output of your MIDI-OUT port, or optionally a Trigger/Tsunami audio socket.  
+* Buzz LED - if your gurdy supports and uses the LED buzz/coup indicator, you can turn it on or off here.  This is also a persistent setting.  If you don't have LED support compiled in to your version of the code, this option won't appear at all.
+* Accessory Pedal - if your gurdy supports an accessory pedal jack, you can activate it here.  This is off by default every time you turn your gurdy on, because it will cause strange behavior if activated without a pedal plugged in.  If you don't have pedal suport compiled in to your version of the code, this option won't appear.
 
 ***
 
