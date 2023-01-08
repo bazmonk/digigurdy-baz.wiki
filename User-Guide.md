@@ -188,14 +188,14 @@ Pressing the "6" button from the main Tuning menu (there is no 6 option listed) 
 
 If you don't save to a slot, your settings here just go away when restarting.
 
-Are they useful?  I don't know.  Do they sound cool?  Some of them!  Are they fun to play with?  Sure!!!
+Are they useful?  I don't know.  Do they sound cool?  Some of them (try the octave one)!  Are they fun to play with?  Sure!!!
 
 ### Other Options
 
 Miscellaneous options are available here:
 
+* Crank Detection (**Geared-crank models**) - select this to re-run the crank detection routine.  If you want to dock/un-dock your gurdy from the body, detach/attach it first and then select this option.
 * EX Button Configuration - the three `EX` buttons can be configured to open the pause menu or mute strings in various ways (which may be useful to bring the drone string in and out during play, for example).  These settings are saved immediately and persist over reboots, and are separate from the tuning save slots.
-  * **Geared-crank models:** instead of this option, there will be an option to re-run the crank detection routine.  If you want to dock/un-dock your gurdy from the body, detach/attach it and then select this option.
 * Screen Configuration - see below.
 * Buzz LED - if your gurdy supports and uses the LED buzz/coup indicator, you can turn it on or off here.  This is also a persistent setting.  If you don't have LED support compiled in to your version of the code, this option won't appear at all.
 * Accessory Pedal - if your gurdy supports an accessory pedal jack, you can activate it here.  This is off by default every time you turn your gurdy on, because it will cause strange behavior if activated without a pedal plugged in.  If you don't have pedal suport compiled in to your version of the code, this option won't appear.
