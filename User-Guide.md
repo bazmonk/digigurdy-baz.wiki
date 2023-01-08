@@ -2,7 +2,7 @@
 
 This is the general setup and use guide for the Digigurdy.
 
-_(This guide covers version 2.3 of the code.  Some features may not be present--or may have changed--since the last update of this doc.)_
+_(This guide covers version 2.4 of the code.  Some features may not be present--or may have changed--since the last update of this doc.)_
 
 - [Digigurdy User Guide](#digigurdy-user-guide)
   * [Getting Started](#getting-started)
@@ -26,7 +26,9 @@ _(This guide covers version 2.3 of the code.  Some features may not be present--
       - [Volume](#volume)
       - [The Secret Fun Menu](#the-secret-fun-menu)
     + [Other Options](#other-options)
+      - [EX Button Configuration](#ex-button-configuration)
       - [Screen Configuration](#screen-configuration)
+      - [Input/Output Configuration](#inputoutput-configuration)
   * [Startup Menu](#startup-menu)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>(Generated with markdown-toc)</a></i></small>
@@ -199,6 +201,8 @@ Miscellaneous options are available here:
 * Accessory Pedal - if your gurdy supports an accessory pedal jack, you can activate it here.  This is off by default every time you turn your gurdy on, because it will cause strange behavior if activated without a pedal plugged in.  If you don't have pedal suport compiled in to your version of the code, this option won't appear.
 * About Digigurdy - the title/about screen, as well as a simple thank-you screen to people that have particularly helped on this project.  Click the `X` button to move through the screens.
 
+#### EX Button Configuration
+
 #### Screen Configuration
 
 New in v2.2.0 are improved configuration options for the display:
@@ -215,6 +219,8 @@ New in v2.2.0 are improved configuration options for the display:
   * Only the printed note, centered
   * Only the staff, centered
   * Blank
+
+#### Input/Output Configuration
 
 ***
 
