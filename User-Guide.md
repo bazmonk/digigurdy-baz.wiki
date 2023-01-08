@@ -13,7 +13,7 @@ _(This guide covers version 2.4 of the code.  Some features may not be present--
       - [BS-16i](#bs-16i)
       - [Soundfonts](#soundfonts)
       - [MIDI Channels](#midi-channels)
-    + [Tsunami/Trigger Support](#tsunami-trigger-support)
+    + [Tsunami/Trigger Support](#tsunamitrigger-support)
   * [Controls](#controls)
     + [Key Combinations](#key-combinations)
   * [Play](#play)
