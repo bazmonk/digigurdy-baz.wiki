@@ -210,6 +210,8 @@ The three `EX` buttons can be configured to perform a variety of different funct
 
 _New in 2.4:_ the transpose and capo buttons are also configurable buttons and show up as EX4, EX5, and EX6 in this menu.
 
+_New in 2.5:_ the auto-crank button is also configurable now, and shows up as "Big" in this menu.
+
 EX button functions available: 
 * Open the Pause Menu
 * Cycle through melody string muting combinations
@@ -221,6 +223,7 @@ EX button functions available:
 * Transpose down
 * Transpose up
 * Cycle through 0, +2, +4 semitone capo
+* Auto-crank (sound on/off)
 
 #### Screen Configuration
 
