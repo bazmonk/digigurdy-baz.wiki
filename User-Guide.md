@@ -2,7 +2,7 @@
 
 This is the general setup and use guide for the Digigurdy.
 
-_(This guide covers version 2.4 of the code.  Some features may not be present--or may have changed--since the last update of this doc.)_
+_(This guide covers version 2.5 of the code.  Some features may not be present--or may have changed--since the last update of this doc.)_
 
 - [Digigurdy User Guide](#digigurdy-user-guide)
   * [Getting Started](#getting-started)
