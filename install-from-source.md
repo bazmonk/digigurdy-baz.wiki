@@ -1,6 +1,8 @@
-# THIS PAGE IS OUTDATED.  WILL BE UPDATED.
+## Installation from Source
 
-## Installation
+These instructions are for building this code for use on your gurdy from source.  This is only necessary if you want to make non-standard changes to the code or configuration.  For most users, you can request a build from me and install with a little less hassle via [these instructions](install-by-hex)
+
+### Step 1: 
 
 ### OLED Display
 
