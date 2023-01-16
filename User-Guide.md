@@ -11,6 +11,7 @@ _(This guide covers version 2.5 of the code.  Some features may not be present--
     + [First-time Startup](#first-time-startup)
     + [MIDI Setup](#midi-setup)
       - [BS-16i](#bs-16i)
+      - [Windows PC Options](#windows-pc-options)
       - [Soundfonts](#soundfonts)
       - [MIDI Channels](#midi-channels)
     + [Tsunami/Trigger Support](#tsunamitrigger-support)
@@ -73,6 +74,10 @@ It has been reported by at least one user that AirPods with and Apple device is 
 #### BS-16i
 
 The closest thing Digigurdy has to a "standard" MIDI sampler is BS-16i, available for iOS.  It offers lots of features and it's inexpensive and works nicely with Bluetooth MIDI or USB.
+
+#### Windows PC Options
+
+Michael Coene on Facebook shared what he does to use his Windows-based PC for playback.  [See here](./midi-on-win).
 
 #### Soundfonts
 
