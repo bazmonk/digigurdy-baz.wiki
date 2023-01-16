@@ -22,19 +22,15 @@ Refer here for help compiling, installing, and using this code on your Digigurdy
 
 ### Latest Builds
 
-**NOTE: The versions below (especially the testing version) are _not_ necessarily the latest versions.  They're just the latest version with pre-compiled builds available.**
+I provide pre-compiled builds upon request.  Major updates (versions that production Digi-Gurdies ship with) will have builds here for download, but I'm not going to make builds of every single test version unless people request it.
 
-These are the latest builds available pre-compiled.  The builds are `.hex` files in the `/builds` folder in these branches of the repository.  Simply download the ZIP file here as-needed, extract it on your computer, and find the builds folder in it.
+That said, file an issue here or hit me up on the Facebook group, and _I'm more than happy_ to make you a build if you want one.  I can usually get to it pretty quickly once I get the message.
 
-| Crank Style | Teensy Board | Screen Type | Secondary Audio | LED/Accessory Pedal? | Version | Branch | ZIP Download |
-| --- | ----------- | --------- | --- | --- | --- | --- | --- |
-| Optical | Teensy4.1 - HW SPI | "White" OLED | MIDI-OUT/Trigger | Pedal (MIDI only) | **2.4.0** | [main](https://github.com/bazmonk/digigurdy-baz/tree/main) | https://github.com/bazmonk/digigurdy-baz/archive/refs/heads/main.zip |
-| Optical | Teensy4.1 - HW SPI | "White" OLED | MIDI-OUT/Trigger | Pedal (MIDI only) | **2.5.2** | [testing](https://github.com/bazmonk/digigurdy-baz/tree/testing) | https://github.com/bazmonk/digigurdy-baz/archive/refs/heads/testing.zip |
-| LEGACY VERSIONS |
-| Crank | Teensy3.5 - SW SPI | "Blue"(3.5 only) OLED | Tsunami(3.5) | No | 2.0.23 | [2.0.0](https://github.com/bazmonk/digigurdy-baz/tree/2.0.0) | https://github.com/bazmonk/digigurdy-baz/archive/refs/heads/2.0.0.zip |
-| Optical, Crank | Teensy3.5,4.1 - SW SPI | "White" and "Blue"(3.5 only) OLED | MIDI-OUT, Tsunami(3.5) | LED (Optical Only, Pedal (MIDI only) | 2.0.22 | [2.0.0](https://github.com/bazmonk/digigurdy-baz/tree/2.0.0) | https://github.com/bazmonk/digigurdy-baz/archive/refs/heads/2.0.0.zip |
-| Motor | Teensy3.5 | "White" and "Blue" OLED | MIDI-OUT | None | 1.4.1 | [v1.4.1](https://github.com/bazmonk/digigurdy-baz/tree/v1.4.1) | https://github.com/bazmonk/digigurdy-baz/archive/refs/heads/v1.4.1.zip |
-| Motor | Teensy4.1 | "White" OLED | MIDI-OUT | None | 1.4.1 | [v1.4.1](https://github.com/bazmonk/digigurdy-baz/tree/v1.4.1) | https://github.com/bazmonk/digigurdy-baz/archive/refs/heads/v1.4.1.zip |
+The main branch builds directory is here: https://github.com/bazmonk/digigurdy-baz/tree/main/builds
+
+The testing branch builds directory is here: https://github.com/bazmonk/digigurdy-baz/tree/testing/builds
+
+The 2.0 tree is for digi-gurdies that do not have their screen wired for hardware SPI.  This is just about every gurdy built before early December, 2022.  The latest version of the code that supports these gurdies is here: https://github.com/bazmonk/digigurdy-baz/tree/2.0.0/builds
 
 ## Compiling the Code Manually
 
