@@ -26,11 +26,12 @@ I provide pre-compiled builds upon request.  Major updates (versions that produc
 
 That said, file an issue here or hit me up on the Facebook group, and _I'm more than happy_ to make you a build if you want one.  I can usually get to it pretty quickly once I get the message.
 
-The main branch builds directory is here: https://github.com/bazmonk/digigurdy-baz/tree/main/builds
+* The main branch builds directory is here: https://github.com/bazmonk/digigurdy-baz/tree/main/builds
 
-The testing branch builds directory is here: https://github.com/bazmonk/digigurdy-baz/tree/testing/builds
+* The testing branch builds directory is here: https://github.com/bazmonk/digigurdy-baz/tree/testing/builds
 
-The 2.0 tree is for digi-gurdies that do not have their screen wired for hardware SPI.  **This is just about every gurdy built before early December, 2022.**  The latest version of the code that supports these gurdies is here: https://github.com/bazmonk/digigurdy-baz/tree/2.0.0/builds
+* The 2.0 tree is for digi-gurdies that do not have their screen wired for hardware SPI.  **This is just about every gurdy built before early December, 2022.**  The latest version of the code that supports these gurdies is here: https://github.com/bazmonk/digigurdy-baz/tree/2.0.0/builds
+  - See (here)[https://github.com/bazmonk/digigurdy-baz/wiki/hardware-spi] if you're comfortable with a soldering iron and want to make the changes to your older gurdy to support the newest code.  
 
 ## Compiling the Code Manually
 
