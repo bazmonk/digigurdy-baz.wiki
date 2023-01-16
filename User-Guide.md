@@ -104,6 +104,8 @@ The Tsunami and Trigger supply _line-level audio_.  It is not powerful enough to
 
 On this repository are zip files for the Tsunami and Trigger, which contain the wav files and configuration files necessary for it work.  To install them, remove the microSD card from the Tsunami/Trigger, attach it to computer, delete every file on the card, and copy the contents of the `mono` or `stereo` folder inside the zip file (whichever one is there) directly onto the microSD card.  Don't copy the mono/stereo directory itself, just the contents inside it.  Then eject the card and re-insert it into the Tsunami/Trigger board.
 
+**NOTE: If you are installing your own Trigger unit, it must have updated firmware (1.3 or higher).  Older firmware versions are confirmed to not work.**
+
 ***
 
 ## Controls
