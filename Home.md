@@ -31,7 +31,7 @@ That said, file an issue here or hit me up on the Facebook group, and _I'm more 
 * The testing branch builds directory is here: https://github.com/bazmonk/digigurdy-baz/tree/testing/builds
 
 * The 2.0 tree is for digi-gurdies that do not have their screen wired for hardware SPI.  **This is just about every gurdy built before early December, 2022.**  The latest version of the code that supports these gurdies is here: https://github.com/bazmonk/digigurdy-baz/tree/2.0.0/builds
-  - See (here)[https://github.com/bazmonk/digigurdy-baz/wiki/hardware-spi] if you're comfortable with a soldering iron and want to make the changes to your older gurdy to support the newest code.  
+  - See [here](./hardware-spi) if you're comfortable with a soldering iron and want to make the changes to your older gurdy to support the newest code.  
 
 ## Compiling the Code Manually
 
