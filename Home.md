@@ -30,7 +30,7 @@ The main branch builds directory is here: https://github.com/bazmonk/digigurdy-b
 
 The testing branch builds directory is here: https://github.com/bazmonk/digigurdy-baz/tree/testing/builds
 
-The 2.0 tree is for digi-gurdies that do not have their screen wired for hardware SPI.  This is just about every gurdy built before early December, 2022.  The latest version of the code that supports these gurdies is here: https://github.com/bazmonk/digigurdy-baz/tree/2.0.0/builds
+The 2.0 tree is for digi-gurdies that do not have their screen wired for hardware SPI.  **This is just about every gurdy built before early December, 2022.**  The latest version of the code that supports these gurdies is here: https://github.com/bazmonk/digigurdy-baz/tree/2.0.0/builds
 
 ## Compiling the Code Manually
 
