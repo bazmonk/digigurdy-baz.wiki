@@ -8,7 +8,7 @@ You need :
 
 1. A digigurdy
 
-1. the soundfront file, that can be found in Basil's repo (i.e. here, this repo -Baz) : [https://github.com/baz.../digigurdy-baz/tree/main/soundfonts](https://github.com/bazmonk/digigurdy-baz/tree/main/soundfonts?fbclid=IwAR07YuGzGm264DXRHtIbljUUtHM1RZNiDyx1Et0Pt15LMRzaWfROXM-HXpw)
+1. the soundfront file, that can be found in Basil's repo (i.e. here, this repo -Baz): [https://github.com/baz.../digigurdy-baz/tree/main/soundfonts](https://github.com/bazmonk/digigurdy-baz/tree/main/soundfonts?fbclid=IwAR07YuGzGm264DXRHtIbljUUtHM1RZNiDyx1Et0Pt15LMRzaWfROXM-HXpw)
 
 1. The sofranzo software : [https://www.plogue.com/downloads.html](https://www.plogue.com/downloads.html?fbclid=IwAR3KQ4LUZ-XQZhgy9XH83jxoQvxx_hXhMeJHzJLqdqb59vfGi5dDbHPsIlM) (be sure to download the sofranzo one, and not the other ones in this list)
 
