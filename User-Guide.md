@@ -48,7 +48,7 @@ If you're coming here to upgrade your Digi-Gurdy's code, head on [over here](htt
 The (post-October '22) gurdies use a USB-B (the square-kind of plug that printers use) plug to attach to a USB power source.  This can be:
 
 * The built-in battery - below the power socket is a power bank that accepts an _unprotected_ 18650 Li-ion battery.  You can unscrew the front plate holding the bank, and unscrew the access panel on the underside to install the battery.  The power bank itself charges via a standard microUSB cable.
-* A USB charger (e.g. for a phone) or your own USB battery (1A @ 5V should be plenty).
+* A USB charger (e.g. for a phone) or your own USB battery (500mA @ 5V is plenty, which is the minimum standard).
 * A tablet or phone (possibly with an adapter or on-the-go cable), computer, etc. that has a powered USB port.
   * Trigger/Tsunami models: in testing a Digi-Gurdy with a Trigger running uses about 250mA of current.  This is too much for an iPad with a lightning connector to power.  They will work in MIDI mode but need to be powered a different way when using the built-in sampler.
 
