@@ -252,6 +252,7 @@ New in v2.2.0 are improved configuration options for the display:
 #### Input/Output Configuration
 
 * Secondary Output - in addition to USB MIDI, you can choose between a second output of your MIDI-OUT port, or optionally a Trigger/Tsunami audio socket.  
+* MIDI Melody Vibrato - When using MIDI a constant modulation value can be sent on the melody strings, meant to simulate a vibrato on the keys.  You can adjust how much to send (if any) here.  I personally use a value of 16 if you want to try it.  Default is 0.
 * Buzz LED - if your gurdy supports and uses the LED buzz/coup indicator, you can turn it on or off here.  This is also a persistent setting.  If you don't have LED support compiled in to your version of the code, this option won't appear at all.
 * Accessory Pedal - if your gurdy supports an accessory pedal jack, you can activate it here.  This is off by default every time you turn your gurdy on, because it will cause strange behavior if activated without a pedal plugged in.  If you don't have pedal suport compiled in to your version of the code, this option won't appear.
 
