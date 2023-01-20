@@ -14,9 +14,9 @@ Refer here for help compiling, installing, and using this code on your Digigurdy
 
 ## Installing/Upgrading your Digigurdy
 
-* [Updating your Digigurdy (with pre-compiled code)](install-by-hex) - how to install the "builds" listed below to upgrade the software on your gurdy without having to compile it yourself.  Here's a video of the process:
+* [Updating your Digigurdy (with pre-compiled code)](install-by-hex) - how to install the "builds" listed below to upgrade the software on your gurdy without having to compile it yourself.  Here's a video of the process **_(recently updated!)_**:
 
-  [![Loading Software Updates to Digi-Gurdy](https://img.youtube.com/vi/XpZLFBAtYpw/0.jpg)](https://www.youtube.com/watch?v=XpZLFBAtYpw "Loading Software Updates to Digi-Gurdy")
+  [![Loading Software Updates to Digi-Gurdy](https://img.youtube.com/vi/RtfoC42UstU/0.jpg)](https://www.youtube.com/embed/RtfoC42UstU "Loading Software Updates to Digi-Gurdy")
 
   (Performed and narrated by John Dingley himself!)
 
