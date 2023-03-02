@@ -8,7 +8,7 @@ Refer here for help compiling, installing, and using this code on your Digigurdy
 
 ## User Guide
 
-* [Digigurdy User Guide](https://github.com/bazmonk/digigurdy-baz/wiki/User-Guide) - setup, operation, and general use
+* [Digigurdy User Guide](https://github.com/bazmonk/digigurdy-baz/wiki/User-Guide) - setup, operation, and general use.  This is the “big user manual” that explains all the features and use.  
 
 * [Quick Start Guide (Under Construction)](Quick-Start-Guide) - by David aka Gubbledenut
 
