@@ -1,1 +1,1 @@
-What does this thing do?
+This is the “big user manual”.  I try to keep this updated with all the features and details of using the Digi-gurdy software.
