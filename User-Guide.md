@@ -2,7 +2,7 @@
 
 This is the general setup and use guide for the Digigurdy.
 
-_(This guide covers version 2.5 of the code.  Some features may not be present--or may have changed--since the last update of this doc.)_
+_(This guide covers version 3.0 of the code.  Some features may not be present--or may have changed--since the last update of this doc.)_
 
 - [Digigurdy User Guide](#digigurdy-user-guide)
   * [Getting Started](#getting-started)
@@ -45,22 +45,21 @@ If you're coming here to upgrade your Digi-Gurdy's code, head on [over here](htt
 
 ### Power
 
-The (post-October '22) gurdies use a USB-B (the square-kind of plug that printers use) plug to attach to a USB power source.  This can be:
+The (post-October '22) gurdies use a USB-B (the square-kind of plug that printers use) plug to attach to a USB power source.  
 
-* The built-in battery - below the power socket is a power bank that accepts an _unprotected_ 18650 Li-ion battery.  You can unscrew the front plate holding the bank, and unscrew the access panel on the underside to install the battery.  The power bank itself charges via a standard microUSB cable.
-* A USB charger (e.g. for a phone) or your own USB battery (500mA @ 5V is plenty, which is the minimum standard).
-* A tablet or phone (possibly with an adapter or on-the-go cable), computer, etc. that has a powered USB port.
-  * Trigger/Tsunami models: in testing a Digi-Gurdy with a Trigger running uses about 250mA of current.  This is too much for an iPad with a lightning connector to power.  They will work in MIDI mode but need to be powered a different way when using the built-in sampler.
+In addition to a standard USB charger or battery, the Digi-Gurdy also includes a built-in power bank.  To use it, you’ll need to buy an *unprotected* 18650 battery (unprotected is important, protected batteries are a little too big), unscrew the cover to pull out the power bank, and install the battery.  It charges with a microUSB cable, and should provide around 15 hours of play on a charge.
 
-There's no on/off switch: powering it turns it on, and unplugging the power turns it off.  _New in 2.4:_ the Trigger/Tsunami will power on and off depending on whether or not you're using it to save battery.
+USB-C and newer tablets and phones should also be able to power a Digi-gurdy.  It consumes about 130/240mA (MIDI/Trigger mode), well below the 500mA USB standard.  However, some devices aren’t designed to power devices out of their charging port and won’t be able to do it.  Older iPads with lightning connectors, for example, can’t power the gurdy on their own.  For devices like these, there are “camera adapters” that give you ports to plug in the Digi-Gurdy and a power cable into your tablet/device, and these should work.
+
+There's no on/off switch: powering it turns it on, and unplugging the power turns it off.  The Trigger/Tsunami will power on and off internally depending on whether or not you're using it.
 
 ### First-time Startup
 
-After powering up the gurdy, you'll get the startup menu.  **If this is your first time running a new version**, under option 4 is an option to "Clear EEPROM".  This clears the memory of the gurdy and sets some defaults, and this is recommended after updating your gurdy to prevent possible buggy behavior.  It will erase any saved presets: fair warning.
+After powering up the gurdy, you'll get the startup menu.  **If this is your first time running a new version**, under option 4 is an option to "Reset All Settings".  This clears the memory of the gurdy and sets some defaults, and this is recommended after updating your gurdy to prevent possible buggy behavior.  It will erase any saved presets: fair warning.
 
 ### MIDI Setup
 
-The Digigurdy is a MIDI controller.  It connects to a MIDI sampler/synthesizer (like the BS-16i app on iOS, or Garageband on a Mac) to actually make sound.  There's two ways to connect your Digigurdy:
+The Digi-gurdy is a MIDI controller.  It connects to a MIDI sampler/synthesizer (like the BS-16i app on iOS, or Garageband on a Mac) to actually make sound.  There's two ways to connect your gurdy via MIDI:
 
 * USB - in addition to power, the USB cable also sends standard MIDI on it.  If you're plugging the gurdy into an iPad, computer, etc. for power, you can also receive MIDI through it.
 
@@ -98,7 +97,7 @@ The Digigurdy uses these channels:
 
 ### Tsunami/Trigger Support
 
-If your gurdy has a Tsunami or Trigger wav sampler built-in, it can output audio directly to headphones or powered speakers.
+If your gurdy has a Tsunami or Trigger wav sampler built-in (models from digigurdy.com have Tirggers built-in starting around March 2023), it can output audio directly to headphones or powered speakers.
 
 The Tsunami and Trigger supply _line-level audio_.  It is not powerful enough to run large speakers on its own and powered/amplified speakers are recommended for anything larger than headphones.
 
